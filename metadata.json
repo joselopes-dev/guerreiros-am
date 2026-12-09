@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Chefões do Amazonas-3",
+  "description": "Jogo de ação 2D no cenário do Teatro Amazonas em Manaus, enfrentando os chefões Júnior, Noah, Rhallison e Caveira Man em batalhas melhor de 3 rounds com elementos regionais da Amazônia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

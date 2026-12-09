@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    width: 100%;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #090e17;
+    color: #f8f1e1;
+    font-family: var(--font-sans);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.amazon-border-pattern {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(244, 197, 83, 0.42) 0px,
+    rgba(244, 197, 83, 0.42) 10px,
+    transparent 10px,
+    transparent 14px,
+    rgba(28, 166, 107, 0.45) 14px,
+    rgba(28, 166, 107, 0.45) 20px,
+    transparent 20px,
+    transparent 24px
+  );
+}
+
+@media (orientation: portrait) and (hover: none) and (pointer: coarse) {
+  .mobile-portrait-notice {
+    display: flex !important;
+  }
+}
+
+@keyframes championConfettiFall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(108vh) rotate(520deg);
+    opacity: 0;
+  }
+}
+
+@keyframes championTrophyFloat {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-5px) scale(1.04);
+  }
+}
+
+.champion-confetti {
+  animation-name: championConfettiFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.champion-trophy-float {
+  animation: championTrophyFloat 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .champion-confetti,
+  .champion-trophy-float {
+    animation: none !important;
+  }
+}
+

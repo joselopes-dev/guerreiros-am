@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#15263d" />
+      <stop offset="65%" stop-color="#0b1322" />
+      <stop offset="100%" stop-color="#070b14" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe799" />
+      <stop offset="50%" stop-color="#f4c553" />
+      <stop offset="100%" stop-color="#d96c3b" />
+    </linearGradient>
+    <linearGradient id="emerald" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ef7c5" />
+      <stop offset="100%" stop-color="#199e6d" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="214" fill="none" stroke="url(#gold)" stroke-width="14" opacity="0.9" />
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#36d69d" stroke-width="5" opacity="0.45" />
+  <!-- Teatro Amazonas Dome Silhouette -->
+  <path d="M126 332 L126 268 Q256 176 386 268 L386 332 Z" fill="#132238" stroke="url(#gold)" stroke-width="8" />
+  <path d="M164 252 Q256 178 348 252" fill="none" stroke="url(#emerald)" stroke-width="8" stroke-linecap="round" />
+  <!-- Crossed Martial Fists / Crown Emblem -->
+  <path d="M160 170 L204 114 L256 154 L308 114 L352 170 L330 206 L182 206 Z" fill="url(#gold)" />
+  <path d="M188 308 L256 232 L324 308 L292 346 L220 346 Z" fill="url(#emerald)" stroke="#070b14" stroke-width="6" />
+  <path d="M256 244 L298 306 L256 344 L214 306 Z" fill="url(#gold)" />
+  <!-- Bottom Ribbon -->
+  <rect x="116" y="348" width="280" height="54" rx="14" fill="#111a2e" stroke="url(#gold)" stroke-width="6" />
+  <text x="256" y="384" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="30" letter-spacing="4" fill="#ffe799">AMAZONAS</text>
+</svg>
